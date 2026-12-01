@@ -22,7 +22,7 @@
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
     "css-loader": "^7.1.2",
-    "glob": "^11.0.0",
+    "glob": "^14.0.6",
     "style-loader": "^4.0.0",
     "swc-loader": "^0.2.6",
     "typescript": "^5.5.4",
